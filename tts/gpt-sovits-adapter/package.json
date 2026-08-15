@@ -1,0 +1,23 @@
+{
+  "name": "gpt-sovits-adapter",
+  "version": "1.0.0",
+  "description": "Local NextChat-compatible adapter for GPT-SoVITS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "gpt-sovits",
+    "nextchat",
+    "tts"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.18.1",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "fs-extra": "^11.4.0"
+  }
+}

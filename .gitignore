@@ -49,3 +49,16 @@ masks.json
 
 # mcp config
 app/mcp/mcp_config.json
+
+# local TTS assets and generated files
+tts/gpt-sovits-adapter/node_modules/
+tts/voice_profiles/
+tts/GPT-SoVITS/
+*.wav
+*.mp3
+*.flac
+*.pth
+*.ckpt
+*.pt
+*.bin
+*.onnx
